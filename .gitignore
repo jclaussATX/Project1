@@ -1,0 +1,7 @@
+GameMaker resource order (prevents merge conflicts in Asset Browser)
+*.resource_order
+
+OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
