@@ -1,0 +1,9 @@
+phy_position_x=clamp(mouse_x,obj_test.x-16,obj_test.x+80);
+phy_position_y=clamp(mouse_y,obj_test.y-32,obj_test.y+64);
+//x_length=(phy_position_x-obj_test.x+32);
+//y_lenght=(obj_test.y+16-phy_position_y);
+//armlength=sqrt((phy_position_x-obj_test.x+32)^2+(obj_test.y+16-phy_position_y)^2);
+//x_angle=darccos((phy_position_x-obj_test.x+32)/armlength);
+//y_angle=darcsin((obj_test.y+16-phy_position_x)/armlength);
+//if(
+//phy_rotation=

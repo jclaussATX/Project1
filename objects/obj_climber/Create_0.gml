@@ -1,0 +1,11 @@
+hspeed=0;
+vspeed=0;
+y_speed=1.375*2;
+x_speed=1;
+y_spr_speed=1;
+x_spr_speed=1;
+on_ladder=false;
+left_button=vk_left;
+right_button=vk_right;
+up_button=vk_up;
+down_button=vk_down;

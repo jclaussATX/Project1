@@ -1,0 +1,1 @@
+//rope hits walls

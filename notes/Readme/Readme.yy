@@ -1,0 +1,12 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"Readme",
+  "name":"Readme",
+  "openedOnFirstLoad":true,
+  "parent":{
+    "name":"Library-Whip-RopePhysics",
+    "path":"Library-Whip-RopePhysics.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
